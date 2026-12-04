@@ -28,10 +28,10 @@ Zadání domácích úkolů najdete v [poštovní sově](https://owl.mff.cuni.cz
 | 3   | 16.10.2026 | Lineární zobrazení, regulární matice a inverzní matice        | [cv3.pdf](/teaching/2627/la1/cv/cv3.pdf) | [EoLA: Ch. 3](https://www.youtube.com/watch?v=kYB8IZa5AuE&list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab&index=3) |
 | 4   | 23.10.2026 | Grupy, permutace a grupa permutací                            | [cv4.pdf](/teaching/2627/la1/cv/cv4.pdf) | [3B1B: Group theory](https://www.youtube.com/watch?v=mH0oCDa74tE)                                          |
 | 5   | 30.10.2026 | Permutace a grupa permutací                                   | [cv5.pdf](/teaching/2627/la1/cv/cv5.pdf) |                                                                                                            |
-| 6   | 13.11.2026  | Tělesa                                                       | [cv6.pdf](/teaching/2627/la1/cv/cv6.pdf) |                                                                                                            |
-| 7   | 20.11.2026  | Vektorové prostory, lineární obal, lineární kombinace        | [cv7.pdf](/teaching/2627/la1/cv/cv7.pdf) | [3B1B: Abstract vector spaces](https://www.youtube.com/watch?v=TgKwz5Ikpc8)                                |
-| 8   | 27.11.2026  | Lineární nezávislost, báze a souřadnice        | [cv8.pdf](/teaching/2627/la1/cv/cv8.pdf) |                               |
-| 9   | 4.12.2026  | Dimenze a maticové prostory        | [cv9.pdf](/teaching/2627/la1/cv/cv9.pdf) |                               |
+| 6   | 13.11.2026 | Tělesa                                                        | [cv6.pdf](/teaching/2627/la1/cv/cv6.pdf) |                                                                                                            |
+| 7   | 20.11.2026 | Vektorové prostory, lineární obal, lineární kombinace         | [cv7.pdf](/teaching/2627/la1/cv/cv7.pdf) | [3B1B: Abstract vector spaces](https://www.youtube.com/watch?v=TgKwz5Ikpc8)                                |
+| 8   | 27.11.2026 | Lineární nezávislost, báze a souřadnice                       | [cv8.pdf](/teaching/2627/la1/cv/cv8.pdf) | [EoLA: Ch. 2](https://www.youtube.com/watch?v=k7RM-ot2NWY&list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab)         |
+| 9   | 4.12.2026  | Dimenze a maticové prostory                                   | [cv9.pdf](/teaching/2627/la1/cv/cv9.pdf) | [EoLA: Ch. 7](https://www.youtube.com/watch?v=uQhTuRlWMxw&list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab)         |
 
 
 ---
