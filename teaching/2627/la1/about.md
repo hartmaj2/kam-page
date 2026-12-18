@@ -33,7 +33,7 @@ Zadání domácích úkolů najdete v [poštovní sově](https://owl.mff.cuni.cz
 | 8   | 27.11.2026 | Lineární nezávislost, báze a souřadnice                       | [cv8.pdf](/teaching/2627/la1/cv/cv8.pdf)   | [EoLA: Ch. 2](https://www.youtube.com/watch?v=k7RM-ot2NWY&list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab)         |
 | 9   | 4.12.2026  | Dimenze a maticové prostory                                   | [cv9.pdf](/teaching/2627/la1/cv/cv9.pdf)   | [EoLA: Ch. 7](https://www.youtube.com/watch?v=uQhTuRlWMxw&list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab)         |
 | 10  | 11.12.2026 | Definice linearity, matice lineárního zobrazení               | [cv10.pdf](/teaching/2627/la1/cv/cv10.pdf) |                                                                                                            |
-| 11  | 11.12.2026 | Matice přechodu, matice lin. zobraz., vlastnosti lin. zobraz.               | [cv11.pdf](/teaching/2627/la1/cv/cv11.pdf) |                                                                                                            |
+| 11  | 18.12.2026 | Matice přechodu, matice lin. zobraz., vlastnosti lin. zobraz.               | [cv11.pdf](/teaching/2627/la1/cv/cv11.pdf) |                                                                                                            |
 
 
 ---
